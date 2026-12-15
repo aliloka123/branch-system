@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منظومة إدارة الفرع — إدارة الأسلحة والذخيرة</title>
+    <style>
+      :root {
+        --royal-navy: #0f2c59;
+        --royal-blue: #1864b8;
+        --ordnance-gold: #d4af37;
+        --ordnance-crimson: #b83227;
+        --surface-bg: #f3f6fb;
+      }
+
+      @keyframes branchFadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .branch-enter {
+        animation: branchFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      body.branch-body {
+        background-color: var(--surface-bg);
+        background-image:
+          radial-gradient(circle at 12% 8%, rgba(24, 100, 184, 0.06) 0%, transparent 38%),
+          radial-gradient(circle at 88% 14%, rgba(212, 175, 55, 0.07) 0%, transparent 34%),
+          radial-gradient(circle at 50% 100%, rgba(184, 50, 39, 0.04) 0%, transparent 45%);
+        color: #1e293b;
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        overflow-x: hidden;
+      }
+
+      .branch-body ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+
+      .branch-body ::-webkit-scrollbar-track {
+        background: #e8eef6;
+      }
+
+      .branch-body ::-webkit-scrollbar-thumb {
+        background: #94a3b8;
+        border-radius: 9999px;
+      }
+
+      .branch-body ::-webkit-scrollbar-thumb:hover {
+        background: #0f2c59;
+      }
+
+      @media print {
+        body.branch-body {
+          background: #ffffff !important;
+          background-image: none !important;
+          color: #0f172a !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="branch-body antialiased selection:bg-[#1864b8]/15 selection:text-[#0f2c59]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
